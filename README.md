@@ -1,16 +1,63 @@
-# React + Vite
+- Repositorio = carpeta  controlada por Git
+- commit = snapshot del proyecto 
+- Rama (branch) = linea de trabajo 
+    - local 
+    - internet
+    - Repo 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+#  git init 
+- arrancar un git en el folder 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# git clone 
+- npm i 
 
-## React Compiler
+# estado de los archivos 
+- git status 
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# git add 
+- git add . --> agrega todo
+- git add archivo txt 
 
-## Expanding the ESLint configuration
+# git commit 
+- Alias  -> git commit -m "mensaje"
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# git push 
+- git push origin main -u feature_ejemplo 
+- git push origin feature_ejemplo 
+
+- Branch main --> Estable 
+- Branch develop --> desarrollo
+    - hijos --> features 
+        - develop/view-login 
+
+# git branch 
+- crea una rama 
+
+# git checkout nombreRama 
+- moverse en una rama
+
+# git branch -d nombre-rama 
+
+# git fetch 
+- bajar las ramas del repo 
+
+# Mezclar ramas (merge)
+- git merge nombre-rama 
+    - git add .  + git commit 
+    - develop -> git pull - baja lo que tiene el repo 
+     - van a su rama y hacen git merge develop 
+
+- Resolver de conflictos - entrantes - salientes - locales - rechazar
+
+<<<<<<<<<<HEAD
+tu version 
+
+
+===========
+
+version de la otra rama 
+
+>>>>>>>>>> rama -objetivo
+
+# 
